@@ -1,0 +1,7 @@
+/* change a component through its own variables, no !important */
+.btn-success {
+  --bs-btn-bg: #2f6f4e;
+  --bs-btn-border-color: #2f6f4e;
+  --bs-btn-hover-bg: #24573d;
+  --bs-btn-hover-border-color: #24573d;
+}
